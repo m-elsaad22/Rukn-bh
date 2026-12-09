@@ -116,7 +116,7 @@ def crumbs_block(title: str, permalink: str, leaf, group, geo, city) -> str:
             links.append(f'<span aria-current="page">{name}</span>')
         else:
             links.append(f'<a href="{url}">{name}</a>')
-    sep = f'<span class="sep" aria-hidden="true">‹</span>'
+    sep = '<span class="sep" aria-hidden="true"> » </span>'
     inner = sep.join(links)
     nav = (
         f'<nav class="{MARKER}" aria-label="مسار التنقل" style="'
